@@ -6,4 +6,4 @@
 `GET /products/name/{name}`
 
 ## Get images of product
-`GET /products/images/{productId}`
+`GET /products/{productId}/images`
