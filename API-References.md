@@ -1,8 +1,9 @@
+
 **Contents**
-- [Product](https://github.com/pasutnon/Software-Process/wiki/API-References#product)
-- [Address](https://github.com/pasutnon/Software-Process/wiki/API-References/#address)
-- [Order](https://github.com/pasutnon/Software-Process/wiki/API-References/#order)
-- [User](https://github.com/pasutnon/Software-Process/wiki/API-References#user)
+- [Product](#product)
+- [Address](#address)
+- [Order](#order)
+- [User](#user)
 
 ---
 
