@@ -1,8 +1,8 @@
 **Contents**
-- [Product](https://github.com/pasutnon/Software-Process/wiki/API-References/_edit#product)
-- [Address](https://github.com/pasutnon/Software-Process/wiki/API-References/_edit#address)
-- [Order](https://github.com/pasutnon/Software-Process/wiki/API-References/_edit#order)
-- [User](https://github.com/pasutnon/Software-Process/wiki/API-References/_edit#user)
+- [Product](https://github.com/pasutnon/Software-Process/wiki/API-References#product)
+- [Address](https://github.com/pasutnon/Software-Process/wiki/API-References#address)
+- [Order](https://github.com/pasutnon/Software-Process/wiki/API-References#order)
+- [User](https://github.com/pasutnon/Software-Process/wiki/API-References#user)
 
 ---
 
