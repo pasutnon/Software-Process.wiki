@@ -1,7 +1,7 @@
 **Contents**
 - [Product](https://github.com/pasutnon/Software-Process/wiki/API-References#product)
-- [Address](https://github.com/pasutnon/Software-Process/wiki/API-References#address)
-- [Order](https://github.com/pasutnon/Software-Process/wiki/API-References#order)
+- [Address](https://github.com/pasutnon/Software-Process/wiki/API-References/#address)
+- [Order](https://github.com/pasutnon/Software-Process/wiki/API-References/#order)
 - [User](https://github.com/pasutnon/Software-Process/wiki/API-References#user)
 
 ---
@@ -22,7 +22,50 @@
 
 ## Create new address
 `POST /addresses/user/{userId}`
+`Content-type: application/json`
 
+**Request Params**
+
+|Attribute     |Type          |Required      |Description                 |
+|--------------|--------------|--------------|----------------------------|
+|`userId`|string|yes|Id of user|
+
+**Request Body**
+
+|Attribute     |Type          |Required      |Description                 |
+|--------------|--------------|--------------|----------------------------|
+|`name`|string|yes|ชื่อผู้รับ|
+|`address`|string|yes|ที่อยู่ ex. 'KMUTT 114 Prachautid Rd.' |
+|`district`|string|yes|แขวง|
+|`state`|string|yes|เขต|
+|`province`|string|yes|จังหวัด|
+|`postcode`|string|yes|รหัสไปรษณีย์|
+
+**Example request body**
+```json
+{
+	"name": "พชรพล อภิธนพัฒน์",
+	"address": "56",
+	"state": "bangkok",
+	"province": "bangkok",
+	"postcode": "10150",
+	"district": "bangbon"
+}
+```
+
+**Example response**
+`200 OK`
+```json
+{
+    "id": 40,
+    "name": "พชรพล อภิธนพัฒน์",
+    "address": "56",
+    "district": "bangbon",
+    "state": "bangkok",
+    "province": "bangkok",
+    "postcode": "10150"
+}
+```
 
 # Order
 ## Get order history by user id
