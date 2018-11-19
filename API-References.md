@@ -21,6 +21,36 @@
 ## Get addresses by user id
 `GET /addresses/user/{userId}`
 
+**Request Params**
+
+|Attribute     |Type          |Required      |Description                 |
+|--------------|--------------|--------------|----------------------------|
+|`userId`|string|yes|Id of user|
+
+**Example request body**
+```json
+[
+    {
+        "id": 47,
+        "name": "พชรพล อภิธนพัฒน์",
+        "address": "56",
+        "district": "bangbon",
+        "state": "bangkok",
+        "province": "bangkok",
+        "postcode": "10150"
+    },
+    {
+        "id": 48,
+        "name": "พชรพล อภิธนพัฒน์",
+        "address": "56",
+        "district": "bangbon",
+        "state": "bangkok",
+        "province": "bangkok",
+        "postcode": "10150"
+    }
+]
+```
+
 ## Create new address
 `POST /addresses/user/{userId}`
 `Content-type: application/json`
