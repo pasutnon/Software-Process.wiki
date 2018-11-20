@@ -127,7 +127,7 @@
 |--------------|--------------|--------------|----------------------------|
 |`buyerId`|string|yes|ไอดีของ user.|
 |`orderDetails`|array|yes|รายการ OrderDetail|
-|`paymentId`|string|yes|ไอดีของ PaymentMethod.|
+|`paymentId`|string|no|ไอดีของ PaymentMethod.|
 |`shipmentMethodId`|string|yes|ไอดีของ ShipmentMethod.|
 |`shipmentAddress`|ShipmentAddress|yes|ข้อมูลที่อยู่จัดส่ง|
 
@@ -137,7 +137,7 @@
 {
 	"buyerId": 1,
 	"orderDetails": [],
-	"paymentId": 1,
+	"paymentId": null,
 	"shipmentMethodId": 1,
 	"shipmentAddress": {
 		"name": "My Addresss .inc",
