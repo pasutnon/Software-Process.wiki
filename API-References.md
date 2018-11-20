@@ -47,6 +47,15 @@
         "state": "bangkok",
         "province": "bangkok",
         "postcode": "10150"
+    },
+    {
+        "id": 49,
+        "name": "พชรพล อภิธนพัฒน์",
+        "address": "56",
+        "district": "bangbon",
+        "state": "bangkok",
+        "province": "bangkok",
+        "postcode": "10150"
     }
 ]
 ```
@@ -104,6 +113,67 @@
 
 ## Create order history (Checkout)
 `POST /orders/user/{userId}`
+`Content-type: application/json`
+
+**Request Params**
+
+|Attribute     |Type          |Required      |Description                 |
+|--------------|--------------|--------------|----------------------------|
+|`userId`|string|yes|Id of user|
+
+**Request Body**
+
+|Attribute     |Type          |Required      |Description                 |
+|--------------|--------------|--------------|----------------------------|
+|`buyerId`|string|yes|ไอดีของ user.|
+|`orderDetails`|array|yes|รายการ OrderDetail|
+|`paymentId`|string|yes|ไอดีของ PaymentMethod.|
+|`shipmentMethodId`|string|yes|ไอดีของ ShipmentMethod.|
+|`shipmentAddress`|ShipmentAddress|yes|ข้อมูลที่อยู่จัดส่ง|
+
+
+**Example request body**
+```json
+{
+	"buyerId": 1,
+	"orderDetails": [],
+	"paymentId": 1,
+	"shipmentMethodId": 1,
+	"shipmentAddress": {
+		"name": "My Addresss .inc",
+		"address": "ssss",
+		"district": "Bangbon",
+		"state": "Bangbon",
+		"province": "Nontaburi",
+		"postcode": "10111"
+	}
+}
+```
+
+**Example response**
+`200 OK`
+```json
+{
+    "id": 8,
+    "orderDetails": [],
+    "payment": null,
+    "shipment": {
+        "id": 18,
+        "price": 0,
+        "trackingNumber": null,
+        "shipmentAddress": {
+            "id": 57,
+            "name": "My Addresss .inc",
+            "address": "ssss",
+            "district": "Bangbon",
+            "state": "Bangbon",
+            "province": "Nontaburi",
+            "postcode": "10111"
+        }
+    },
+    "status": "pending"
+}
+```
 
 # User
 ## Signin
